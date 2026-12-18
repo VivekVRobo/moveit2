@@ -12,6 +12,7 @@ set(THIS_PACKAGE_INCLUDE_DEPENDS
     fmt
     ament_cmake
     moveit_core
+    moveit_msgs
     moveit_ros_occupancy_map_monitor
     moveit_ros_planning
     pluginlib
@@ -74,6 +75,7 @@ set_target_properties(moveit_move_group_default_capabilities
 target_link_libraries(
   moveit_move_group_default_capabilities
   moveit_move_group_capabilities_base
+  ${moveit_msgs_TARGETS}
   fmt::fmt
   moveit_core::moveit_core
   moveit_ros_occupancy_map_monitor::moveit_ros_occupancy_map_monitor
